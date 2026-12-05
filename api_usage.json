@@ -1,0 +1,16 @@
+{
+  "months": {
+    "2026-11": {
+      "calls": 133,
+      "runs": 7
+    },
+    "2026-12": {
+      "calls": 76,
+      "runs": 4
+    }
+  },
+  "last_headers": {
+    "X-CallLimit-Remaining": "559"
+  },
+  "updated": "2026-12-05T12:13-05:00"
+}
