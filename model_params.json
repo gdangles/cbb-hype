@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-08",
+  "params": {
+    "rating_weight": 0.8653479410107178,
+    "results_weight": 0.3133865278325098,
+    "sos_weight": 0.0618980605903828,
+    "hca": 4.531859517646189,
+    "total_bias": -1.0295185709706038,
+    "market_a": -0.02441329763276306,
+    "market_b": 0.06452420972748844,
+    "total_a": 0.4183058658998527,
+    "total_c": 0.0800521306313161,
+    "spread_xbar": -1.2239013630317516e-15,
+    "total_xbar": 1.1865043769391146e-14,
+    "spread_alpha": 0.4005255588695782,
+    "spread_beta": 1.0193084155716825,
+    "total_alpha": 73.05227057509855,
+    "total_beta": 0.505130550479522,
+    "sd_margin": 13.008463414089272,
+    "sd_vs_spread": 11.82048059171854,
+    "sd_vs_total": 16.90951033629224
+  },
+  "stats": {
+    "graded_games": 893,
+    "games_with_spread": 836,
+    "model_mae_vs_result": 10.500663657662788,
+    "market_mae_vs_result": 9.464114832535886,
+    "games_with_total": 836,
+    "model_total_mae": 15.055966821844747,
+    "market_total_mae": 13.03468899521531,
+    "learned_share": 0.6906419180201083
+  }
+}
